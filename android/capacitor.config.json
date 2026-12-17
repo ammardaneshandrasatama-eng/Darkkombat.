@@ -1,0 +1,8 @@
+{
+ "appId": "com.yourstudio.darkkombat",
+ "appName": "Dark Kombat",
+ "webDir": "../dist/android-www",
+ "server": {
+  "androidScheme": "https"
+ }
+}
